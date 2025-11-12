@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity" >
+
+    <Button
+        android:id="@+id/btnPrefs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1 SharedPreferences"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2 RecyclerView"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnRoom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3 Room Database"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnAlarm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4 Alarm dan Notification"
+        android:layout_marginTop="12dp"/>
+</LinearLayout>
